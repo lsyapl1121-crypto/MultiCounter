@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --app-bg: #f2f2f7;
+  --app-surface: #ffffff;
+  --app-ink: #0f172a;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--app-bg);
+    color: var(--app-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+      "Pretendard", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+/* Custom subtle scrollbars on desktop */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.14);
+  border-radius: 9999px;
+}
